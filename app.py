@@ -21,19 +21,11 @@ def receive_sensor_data():
     )
     mycursor = mydb.cursor()
 
-    temperature = 0.0
-    humidity = 0.0
-    light = 0.0
-
     data = request.get_json()
-    for sensor, value in data:
-        if sensor == 'temperature':
-            temperature = value
-        if sensor == 'humidity':
-            humidity = value
-        if sensor == 'light':
-            light = value
-
+    
+    temperature = data.get('temperature')
+    humidity = data.get('humidity')
+    light = data.get('light')
 
 
     json_string = json.dumps(data)
