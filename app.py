@@ -67,7 +67,7 @@ def Give_data():
     mydb.close()
 
     return jsonify({
-        "status": "success";
+        "status": "success"
     }), 200
 
 
