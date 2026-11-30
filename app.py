@@ -2,6 +2,8 @@ from flask import Flask, request, jsonify
 import mysql.connector
 import json
 
+#comment ahh
+
 app = Flask(__name__)
 
 sql = "INSERT INTO _data (__data) VALUES (%s)"
