@@ -7,7 +7,7 @@ import json
 app = Flask(__name__)
 
 sql = "INSERT INTO _data (__data) VALUES (%s)"
-sql2 = "INSERT INTO _data (temperature, humidity, light) VALUES (%s, %s, %s, %s)"
+sql2 = "INSERT INTO _data (temperature, humidity, light) VALUES (%s, %s, %s)"
 
 
 @app.route('/sensor/data', methods=['POST'])
@@ -22,7 +22,7 @@ def receive_sensor_data():
     mycursor = mydb.cursor()
 
     data = request.get_json()
-    
+
     temperature = data.get('temperature')
     humidity = data.get('humidity')
     light = data.get('light')
