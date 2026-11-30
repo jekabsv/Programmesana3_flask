@@ -7,8 +7,8 @@ app = Flask(__name__)
 
 sql_depricated = "INSERT INTO _data (__data) VALUES (%s)"
 
-#http://localhost:5000/filter/data?date_from=2026-11-16+12:00:00&date_to=2026-11-16+12:55:00
-#http://localhost:5000/filter/data?date_from=2026-11-06+11:22:00&date_to=2026-11-10+11:22:00
+#http://localhost:5000/filter/get?date_from=2026-11-16+12:00:00&date_to=2026-11-16+12:55:00
+#http://localhost:5000/filter/get?date_from=2026-11-06+11:22:00&date_to=2026-11-10+11:22:00
 
 @app.route('/sensor/data', methods=['POST'])
 def receive_sensor_data():
