@@ -62,13 +62,8 @@ def Give_data():
 
     sql = "SELECT * FROM _data WHERE created_at between %s and %s"
     mycursor.execute(sql, (date_from, date_to))
-
-    mydb.commit()
-    mydb.close()
-
-    return jsonify({
-        "status": "success"
-    }), 200
+    result = mycursor.fetchall()
+    return result
 
 
 if __name__ == '__main__':
